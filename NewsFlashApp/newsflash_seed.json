@@ -1,0 +1,29 @@
+[
+  {
+    "id": "noticia-001",
+    "title": "Última hora: se anuncia un avance histórico en energía limpia",
+    "summary": "Un consorcio internacional presenta una planta piloto que duplica la eficiencia de la energía solar en pruebas oficiales.",
+    "url": "https://example.com/noticias/energia-limpia",
+    "publishedAt": "2026-11-13T08:00:00Z",
+    "isBreaking": true,
+    "source": "NewsFlash"
+  },
+  {
+    "id": "noticia-002",
+    "title": "Última hora: la selección nacional clasifica a la final",
+    "summary": "Con un gol en el último minuto, la selección nacional asegura su lugar en la final del torneo.",
+    "url": "https://example.com/noticias/seleccion-final",
+    "publishedAt": "2026-11-13T07:30:00Z",
+    "isBreaking": true,
+    "source": "NewsFlash"
+  },
+  {
+    "id": "noticia-003",
+    "title": "Última hora: se detecta una lluvia de meteoros visible esta noche",
+    "summary": "Astrónomos confirman que la lluvia de meteoros será visible a simple vista entre las 22:00 y las 02:00.",
+    "url": "https://example.com/noticias/lluvia-meteoros",
+    "publishedAt": "2026-11-13T06:45:00Z",
+    "isBreaking": true,
+    "source": "NewsFlash"
+  }
+]
