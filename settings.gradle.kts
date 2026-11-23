@@ -10,7 +10,9 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // JitPack es obligatorio para MPAndroidChart: no esta en Maven Central.
+        maven { url = uri("https://jitpack.io") }
     }
 }
-rootProject.name = "NewsFlash"
+rootProject.name = "WalletView"
 include(":app")
